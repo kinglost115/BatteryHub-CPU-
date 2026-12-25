@@ -1,0 +1,1 @@
+Laptop Power = CPU 封装功耗与内屏

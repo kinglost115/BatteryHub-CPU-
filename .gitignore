@@ -1,0 +1,16 @@
+# Per-user settings and samples
+*.ini
+*.log
+*.csv
+*.tmp
+
+# Local builds and IDE output
+/build/
+/bin/
+/obj/
+.vs/
+*.pdb
+*.user
+*.zip
+/preview-*.png
+Thumbs.db

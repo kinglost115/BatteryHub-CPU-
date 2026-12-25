@@ -1,0 +1,54 @@
+{
+  "name": "Laptop Power",
+  "description": "插电、离电均显示 CPU 封装功耗。点击查看近 5 分钟曲线与内屏状态。",
+  "icon": "E945",
+  "kind": "text",
+  "run": [
+    "LaptopPower.exe",
+    "--addon"
+  ],
+  "files": [
+    "LaptopPower.exe",
+    "lang/zh-CN.txt"
+  ],
+  "offers": {
+    "settings": true,
+    "shortcuts": false,
+    "scroll": false,
+    "show": true,
+    "position": true,
+    "lock": true,
+    "hover": false,
+    "click": true,
+    "network": false
+  },
+  "settings": [
+    {
+      "kind": "toggle",
+      "key": "AutoHz",
+      "glyph": "E7F4",
+      "name": "内屏自动切换  ·  离电 60 Hz，插电 120 Hz",
+      "default": 0
+    },
+    {
+      "kind": "cycle",
+      "key": "Interval",
+      "glyph": "E823",
+      "name": "CPU 功耗采样间隔",
+      "values": [
+        2,
+        5,
+        10
+      ],
+      "suffix": " 秒",
+      "default": 2
+    }
+  ],
+  "widgets": [
+    {
+      "name": "Laptop Power",
+      "glyph": "E945"
+    }
+  ],
+  "note": "仅显示 CPU 封装功耗。没有有效样本时显示“暂无读数”。"
+}
